@@ -1,0 +1,45 @@
+#tis-images-metabox {
+  margin-top: 8px;
+}
+
+.tis-image-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+}
+
+.tis-image-item {
+  list-style: none;
+  position: relative;
+}
+
+.tis-image-item .thumb img {
+  display: block;
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border: 1px solid #dcdcde;
+  background: #fff;
+}
+
+.tis-image-item .tis-remove {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  width: 22px;
+  height: 22px;
+  line-height: 22px;
+  border-radius: 50%;
+  text-align: center;
+  color: #a00;
+  background: #fff;
+  border: 1px solid #dcdcde;
+}
+
+.tis-image-item.ui-sortable-helper {
+  opacity: 0.8;
+}
+
+

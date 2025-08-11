@@ -1,0 +1,97 @@
+.tis-slider {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+}
+
+.tis-slider-viewport {
+  overflow: hidden;
+}
+
+.tis-slider-track {
+  display: flex;
+  will-change: transform;
+  transition: transform 420ms ease;
+}
+
+.tis-slide {
+  position: relative;
+  min-width: 100%;
+  opacity: 1;
+}
+
+.tis-slide img.tis-image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Fade effect */
+.tis-slider.is-fade .tis-slider-track {
+  display: grid;
+}
+.tis-slider.is-fade .tis-slide {
+  grid-area: 1 / 1;
+  min-width: 100%;
+  opacity: 0;
+  transition: opacity 420ms ease;
+}
+.tis-slider.is-fade .tis-slide.is-active {
+  opacity: 1;
+}
+
+.tis-caption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.45);
+  color: #fff;
+  font-size: 14px;
+  padding: 10px 12px;
+}
+
+.tis-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  border: 0;
+  background: rgba(255,255,255,0.85);
+  color: #111;
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+.tis-arrow:hover { background: #fff; }
+.tis-prev { left: 10px; }
+.tis-next { right: 10px; }
+
+.tis-dots {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+.tis-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.7);
+}
+.tis-dot.is-active { background: #fff; }
+
+.tis-slider:focus-visible .tis-arrow { outline: 2px solid #2684ff; }
+
+
