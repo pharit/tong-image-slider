@@ -147,8 +147,8 @@
     dotsRoot.innerHTML = '';
     this.dotButtons = [];
     for (var i = 0; i < this.slides.length; i++) {
-      var btn = document.createElement('button');
-      btn.type = 'button';
+      var btn = document.createElement('span');
+      //btn.type = 'button';
       btn.className = 'tis-dot' + (i === this.index ? ' is-active' : '');
       btn.setAttribute('aria-label', 'Go to slide ' + (i + 1));
       var self = this;
